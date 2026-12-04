@@ -1,56 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><!-- Título descriptivo para Trips y el sitio --></title>
-  <meta name="description" content="<!-- Resumen claro de las excursiones de rafting disponibles -->">
+
+  <title>Rafting Trips | White Water Rafting</title>
+
+  <meta name="description" content="Explore all of our exciting trips. Compare routes, difficulty levels, and trip durations to find your next adventure.">
+
+  <meta name="author" content="White Water Rafting">
+
   <link rel="stylesheet" href="styles/rafting.css">
 </head>
+
 <body>
-  <!-- Copia aquí el mismo <header> y <nav> de tus otras páginas en wwr/ -->
+
+  <header>
+    <img src="images/z-splash.png" alt="White Water Rafting Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="trips.html">Trips</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
 
   <main>
-    <!-- 1. Llamado a la acción hacia contact.html -->
-    <section>
-      <h2><!-- Invitación a reservar o consultar --></h2>
-      <p><!-- Breve texto motivador --></p>
-      <a href="contact.html"><!-- Texto del botón/enlace --></a>
+
+
+    <section class="home-intro">
+      <h2>Ready for Your Next Adventure?</h2>
+
+      <p>
+        Experience the thrill of white water rafting with our
+        professional guides. Choose your adventure and create
+        unforgettable memories on the river!
+      </p>
+
+      <a href="contact.html">Contact Us to Book Your Trip</a>
     </section>
 
-    <!-- 2. Al menos 3 excursiones detalladas con fotos -->
-    <section>
-      <h2><!-- Encabezado de excursiones destacadas --></h2>
-      <!-- Repite este patrón para mínimo 3 viajes -->
+    <!-- Featured rafting trips -->
+    <section class="trip-card-content">
+      <h2>Our Featured Rafting Trips</h2>
+
       <article>
-        <img src="images/..." alt="<!-- Descripción clara de la foto -->">
-        <h3><!-- Nombre del viaje --></h3>
-        <p><!-- Descripción detallada del recorrido --></p>
+        <img src="images/rafting4_600.jpg" alt="A group of people rafting through exciting river rapids" width="400">
+
+        <h3>River Adventure</h3>
+
+        <p>
+          Enjoy an exciting introduction to white water rafting.
+          This trip is perfect for beginners and families looking
+          for a fun outdoor experience. Our guides will help you
+          navigate gentle rapids while enjoying beautiful river
+          scenery.
+        </p>
+      </article>
+
+      <article>
+        <img src="images/rafting10_1024.jpg" alt="Rafters navigating challenging white water rapids" width="400">
+
+        <h3>White Water Challenge</h3>
+
+        <p>
+          Get ready for an adrenaline-filled adventure through
+          stronger rapids and exciting turns. This trip is ideal
+          for adventure seekers who want to experience the power
+          of the river with guidance from our experienced team.
+        </p>
+      </article>
+
+      <article>
+        <img src="images/rafting29_600.jpg" alt="A rafting group enjoying a scenic river surrounded by nature" width="400">
+
+        <h3>Full Day River Expedition</h3>
+
+        <p>
+          Spend a full day exploring the river, surrounded by
+          spectacular natural landscapes. Enjoy a combination of
+          rafting, scenic stops, and opportunities to appreciate
+          the outdoors. This experience is perfect for those
+          seeking a longer adventure.
+        </p>
       </article>
     </section>
 
-    <!-- 3. Tabla comparativa de todos los viajes disponibles -->
+    <!-- Comparison table -->
     <section>
-      <h2><!-- Encabezado de la tabla --></h2>
+      <h2>Compare Our Rafting Trips</h2>
+
       <table>
         <thead>
           <tr>
-            <th><!-- Columna 1 --></th>
-            <th><!-- Columna 2 --></th>
-            <th><!-- Columna 3 --></th>
+            <th scope="col">Trip Name</th>
+            <th scope="col">Difficulty</th>
+            <th scope="col">Duration</th>
+            <th scope="col">Recommended For</th>
           </tr>
         </thead>
+
         <tbody>
           <tr>
-            <td><!-- Dato 1 --></td>
-            <td><!-- Dato 2 --></td>
-            <td><!-- Dato 3 --></td>
+            <td>River Adventure</td>
+            <td>Beginner</td>
+            <td>2 Hours</td>
+            <td>Families and beginners</td>
+          </tr>
+
+          <tr>
+            <td>White Water Challenge</td>
+            <td>Intermediate</td>
+            <td>4 Hours</td>
+            <td>Adventure seekers</td>
+          </tr>
+
+          <tr>
+            <td>Full Day River Expedition</td>
+            <td>Intermediate</td>
+            <td>6–8 Hours</td>
+            <td>Nature and outdoor lovers</td>
           </tr>
         </tbody>
       </table>
     </section>
+
   </main>
 
-  <!-- Copia aquí el mismo <footer> de tus otras páginas en wwr/ -->
+  <footer>
+    <p>©2026 | White Water Rafting | Mauricio Galindo</p>
+    <nav class="socialmedia">
+      <a href="https://facebook.com">
+        <img src="images/facebook.svg" alt="Facebook">
+      </a>
+      <a href="https://twitter.com">
+        <img src="images/youtube.svg" alt="Youtube">
+      </a>
+      <a href="https://instagram.com">
+        <img src="images/instagram.svg" alt="Instagram">
+      </a>
+    </nav>
+  </footer>
+
 </body>
+
 </html>
